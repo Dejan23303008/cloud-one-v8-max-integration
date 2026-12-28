@@ -46,7 +46,9 @@ Bearbeiter und Prüfer müssen verschiedene Namen haben.
     python3 -m cloudone posteingang chef
     python3 -m cloudone quittieren <id> chef
 
-Tests: `python3 -m unittest tests.test_bus`
+Tests: `python3 -m unittest tests.test_bus tests.test_medien`
+
+Videos prüfen: siehe [ERFAHRUNGEN.md](ERFAHRUNGEN.md)
 
 Neuer Ablauf: Funktion in `SCHRITTE` (`cloudone/ablaeufe.py`) eintragen, testen, dann in `GEPRUEFT` aufnehmen.
 `kombinieren()` schlägt nur Ketten vor und gibt nie etwas frei.
